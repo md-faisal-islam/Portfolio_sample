@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Style.css">
+    
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar my-navber bg-white px-3">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img class="logo-of-navber" src="Portfolio-Site-main/images/Faisal logo.png" alt="Logo">
+            </a>
+
+            <!-- Three-dot button -->
+            <button class="navbar-toggler mobile-menu-btn" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileNavbar" aria-controls="mobileNavbar" aria-label="Open navigation">
+
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </button>
+
+            <!-- Navigation menu -->
+            <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="mobileNavbar">
+
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title">My Portfolio</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <nav class="nav nav-tabs align-items-center flex-column flex-sm-row">
+
+                        <a class="nav-link items-of-navber" href="#">Home</a>
+                        <a class="nav-link items-of-navber" href="#">Portfolio</a>
+                        <a class="nav-link items-of-navber" href="#">Skills</a>
+                        <a class="nav-link items-of-navber" href="#">About</a>
+
+                        <a href="Portfolio-Site-main/Resume_for_portfolio.pdf" class="btn btn-info mt-2 mt-sm-0"
+                            download>
+                            Resume <i class="fa-solid fa-download"></i>
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+
+    <main>
+        <section class="introduction-full-body container p-2 d-flex justify-content-between"
+            style="background-color: #F5F5F0;">
+
+            <div class="my-short-details row p-3">
+                <h1 class="introduction-heading col-12">
+                    HI!<br>I'M MD. FAISAL ISLAM
+
+                </h1>
+                <h6 class="col-12 p-2">SWE || CS Student || Compitative Programmer</h6>
+                <p class="my-introduction-short col-12 p-2">
+                    I am enthusiastic compitative programming.I currently solve 600++ problem in various online
+                    judge.Currently I try to exploring development from fullstack position.
+                </p>
+
+                <div class="icons-linking container col-12 p-2 d-flex align-items-center">
+                    <a href="https://leetcode.com/u/kymV64eyvj/" target="_blank">
+                        <i class="fa-brands fa-leetcode me-4"></i>
+                    </a>
+
+
+                    <a href="https://www.linkedin.com/in/md-faisal-islam-swe/" target="_blank">
+                        <i class="fa-brands fa-linkedin me-4"></i>
+                    </a>
+
+                    <a href="https://github.com/md-faisal-islam" target="_blank">
+                        <i class="fa-brands fa-square-github me-4"></i>
+                    </a>
+
+
+                    <button type="button" class="btn btn-info">Resume <a
+                            href="Portfolio-Site-main/Resume_for_portfolio.pdf"
+                            download="Portfolio-Site-main/Resume_for_protfolio.pdf" target="_blank">
+                            <i class="fa-solid fa-download"></i>
+                        </a></button>
+
+                    <!-- <a href="" target="_blank">
+                        <i class="fa-solid fa-download"></i>
+                    </a> -->
+
+
+                </div>
+            </div>
+
+            <div class="my-portfolio-profile-picture pe-">
+                <img src="Portfolio-Site-main/images/Profile picture.png" alt="Portfolio Picture">
+            </div>
+
+        </section>
+        <section class="mid-portfolio-body container pt-5 d-flex flex-column align-items-center">
+            <h3 class="p-5">Portfolio</h3>
+
+            <div class="cardscontainer">
+
+                <div class="card-1 card mb-3" style="max-width: 900px;">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <div id="rideCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+                                <div class="carousel-inner">
+
+                                    <div class="carousel-item active">
+                                        <img src="Portfolio-Site-main/projects-img/travel-guru-map.png"
+                                            class="d-block w-100 project-img1" alt="Ride Sharing 1">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="Portfolio-Site-main/projects-img/Travel-Search.png"
+                                            class="d-block w-100 project-img1" alt="Ride Sharing 2">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="Portfolio-Site-main/projects-img/travel-guru-map.png"
+                                            class="d-block w-100 project-img1" alt="Ride Sharing 3">
+                                    </div>
+
+                                </div>
+
+                                <button class="carousel-control-prev" type="button" data-bs-target="#rideCarousel"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+
+                                <button class="carousel-control-next" type="button" data-bs-target="#rideCarousel"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Ride Sharing <a class="project-icons"
+                                        href="https://github.com/md-faisal-islam" target="_blank"> <i
+                                            class="fa-solid fa-truck"></i> </a>
+                                </h5>
+
+                                <p class="card-text">A ride-sharing platform that connects passengers with drivers for
+                                    convenient, affordable, and reliable transportation. Users can easily book rides,
+                                    track drivers in real time, and enjoy a seamless travel experience.</p>
+                                - Find a Ride: Passengers can search for available rides by entering their pickup and
+                                destination locations.<br>
+                                - Book a Ride: Users can book a ride based on their preferred route.<br>
+                                - Live Location: Track the driver's location in real time.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-2 card mb-3" style="max-width: 900px;">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <div id="restaurantCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+                                <div class="carousel-inner">
+
+                                    <div class="carousel-item active">
+                                        <img src="Portfolio-Site-main/projects-img/restaurant management.jpg"
+                                            class="d-block w-100 resturnt-project-img" alt="Restaurant 1">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="Portfolio-Site-main/projects-img/restaurant_2.jpg"
+                                            class="d-block w-100 h-auto resturnt-project-img" alt="Restaurant 2">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="Portfolio-Site-main/projects-img/restaurant management.jpg"
+                                            class="d-block w-100 resturnt-project-img" alt="Restaurant 3">
+                                    </div>
+
+                                </div>
+
+                                <button class="carousel-control-prev" type="button" data-bs-target="#restaurantCarousel"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+
+                                <button class="carousel-control-next" type="button" data-bs-target="#restaurantCarousel"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title">Restaurant Management System <a class="project-icons"
+                                        href="https://github.com/md-faisal-islam" target="_blank"> <i
+                                            class="fa-solid fa-utensils"></i></a></h5>
+                                <p class="card-text">A restaurant management system that simplifies daily restaurant
+                                    operations, allowing users to manage food menus, customer orders, table
+                                    reservations, billing, and inventory efficiently. It helps restaurant owners
+                                    streamline workflows, improve customer service, and monitor overall business
+                                    performance.</p>
+
+                                <p>
+                                    - User Login: Restaurant staff and administrators can log in securely.<br>
+                                    - Menu Management: Add, update, and remove food items with prices and
+                                    descriptions.<br>
+                                    - Order Management: Customers can place orders, and staff can manage incoming
+                                    orders.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div
+                class="last-portfolio-body  p-3 rounded d-flex align-items-center justify-content-between gap-5 m-5 w-75">
+
+                <div class="developing-all-skills">
+                    <div class="skill-group expretise-in-Language mb-4">
+                        <h3 class="mb-3">Language:</h3>
+
+                        <ul class="language-expertise list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li><span class="badge bg-secondary fw-normal">HTML</span></li>
+                            <li><span class="badge bg-secondary fw-normal">CSS</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Bootstrap</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Reat.js</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Python</span></li>
+                            <li><span class="badge bg-secondary fw-normal">C++</span></li>
+                            <li><span class="badge bg-secondary fw-normal">JAVA</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group backend-tools mb-4">
+                        <h3 class="mb-3">Backend:</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li><span class="badge bg-secondary fw-normal">FastAPI</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Django</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Express.js</span></li>
+                            <li> <span class="badge bg-secondary fw-normal">NestJS</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Laravel</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group database-expertise mb-4">
+                        <h3 class="mb-3">Database:</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li><span class="badge bg-secondary fw-normal">MySQL</span></li>
+                            <li><span class="badge bg-secondary fw-normal">MongoDB</span></li>
+                            <li><span class="badge bg-secondary fw-normal">PostgreSQL</span></li>
+                            <li><span class="badge bg-secondary fw-normal">OracleDB</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Redis</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group developer-tools mb-4">
+                        <h3 class="mb-3">Tools:</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li><span class="badge bg-secondary fw-normal">VSCode</span></li>
+                            <li><span class="badge bg-secondary fw-normal">GitHub</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Git</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Docker</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Postman</span></li>
+                            <li><span class="badge bg-secondary fw-normal">Cloude Code</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="academic-all-skills text-center pe-5">
+                    <h3>My Education</h3>
+                    <p>B.Sc in CSE <br> City Univerty <br>(2025-2029)</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="contact-section p-5 mx-auto">
+            <h2 class="text-center mb-4">Contact With Me</h2>
+            <form action="" class="contact-form mx-auto p-3">
+                <div class="mb-2 d-flex justify-content-center">
+                    <input type="text" class="form-control contact-input" placeholder="Please Type Your Name" required>
+                </div>
+                <div class="mb-2 d-flex justify-content-center">
+                    <!-- <label for="exampleFormControlInput1" class="form-label">Email address</label> -->
+                    <input type="email" class="form-control contact-input" placeholder="Please Type Your Email"
+                        required>
+                </div>
+                <div class="mb-2 d-flex justify-content-center">
+
+                    <textarea class="form-control contact-message" id="exampleFormControlTextarea1"
+                        placeholder="Write your massage here" rows="3" required></textarea>
+                </div>
+                <div class="d-flex justify-content-center">
+                    <button type="submit" class="btn btn-info send-btn">Send</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <section class="footer-container border border-2 border-dark  d-flex flex-column align-items-center ">
+
+            <!-- <h4>this footer part!</h4>
+              -->
+
+            <p class="text-center pt-5">Copyright © 2021 | MD. Faisal Islam<br> Dhaka,Bangladesh</p>
+
+            <div class="icons-linking  d-flex align-items-center align-items-center pb-5">
+
+                <a href="https://www.linkedin.com/in/md-faisal-islam-swe/" target="_blank">
+                    <i class="fa-brands fa-facebook me-4"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/md-faisal-islam-swe/" target="_blank">
+                    <i class="fa-brands fa-linkedin me-4"></i>
+                </a>
+
+                <a href="https://github.com/md-faisal-islam" target="_blank">
+                    <i class="fa-brands fa-square-github me-4"></i>
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
